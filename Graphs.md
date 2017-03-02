@@ -1,0 +1,1 @@
+The GSF Parser supports the generation of graphs from the CombatLogs in the specified folder to show you your performance over time.
