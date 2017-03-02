@@ -1,0 +1,1 @@
+The GSF Parser offers quite a few settings the user can change to change the behaviour of the GSF Parser.
