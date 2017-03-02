@@ -1,0 +1,1 @@
+The GSF Parser contains a list that contains some of the most useful resources for Galactic StarFighter.
