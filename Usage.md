@@ -1,0 +1,1 @@
+We do our best to make the GSF Parser as simple and straightforward to use as possible.
