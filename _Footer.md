@@ -1,0 +1,1 @@
+_Proudly created by RedFantom, Daethyra and Sprigellania, [gsfparser.tk](https://www.gsfparser.tk)_
