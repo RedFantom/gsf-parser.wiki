@@ -1,0 +1,1 @@
+The GSF Parser supports the parsing of previously created CombatLogs.
