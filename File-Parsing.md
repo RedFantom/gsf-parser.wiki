@@ -24,6 +24,9 @@ On the right in the window you will see information about the ship you used. Thi
 
 If you choose to parse all CombatLogs, multiple matches or multiple spawns, the GSF Parser will show you how many times you used each ship.
 
+## Filters
+This function is in development. For more information, check out [issue #24](https://github.com/RedFantom/GSF-Parser/issues/24).
+
 ### Important note
 When parsing a spawn flown in a bomber, the damage dealt will not be correct, as the damage bombs deal to enemies is not recorded in the CombatLog of the bomber. The only way to get the information is to have a working GSF-Server, about which you can find out more on the Sharing and Leaderboards page.
 
