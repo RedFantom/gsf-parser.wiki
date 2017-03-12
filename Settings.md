@@ -1,1 +1,41 @@
-The GSF Parser offers quite a few settings the user can change to change the behaviour of the GSF Parser.
+The GSF Parser offers quite a few settings the user can change to change the behaviour of the GSF Parser. The settings are divided into the following categories: _GUI settings_, _Parsing settings_, _Share settings_ and _Real-time Parsing settings_.
+
+## GUI settings
+### Parser text color
+The color of all the text you see in the user interface, except for the text in Listboxes such as the events boxes. You can choose a custom color, this must be entered as a HEX-colorcode.
+
+### Parser logo color
+The default GSF Parser logo has a green theme, as it does not choose between either the Imperial or Republic Faction. However, you can choose sides! You can choose a blue or a red theme for the logo as well. The logo is displayed as the icon in the task bar and at start-up in the splash screen.
+
+### Event colors
+You can choose either None to disable the highlighting of events in different colors, basic for only a simple highlighting of events or advanced to also distinguish between, for example, types of abilities and type of weapon damage dealt with.
+
+### Event color scheme
+You can change the colors of the events to something you find easy on the eyes. By default, the colors look like this with advanced colors enabled:
+
+![Default with Advanced colors](https://www.gsfparser.tk/wp-content/uploads/2017/03/normal.png)
+
+An option for lighter pastel colors is also available:
+
+![Pastel with Advanced colors](https://www.gsfparser.tk/wp-content/uploads/2017/03/pastel.png)
+
+You can even create your own custom color scheme by selecting _Custom_ and clicking the _Choose colors_ button. You will see a window like this:
+
+![Colorchooser](https://www.gsfparser.tk/wp-content/uploads/2017/03/colorchooser.png)
+
+You can either enter a HEX color code for each color manually (please note that the color of the entry box will not update when entering manually!), or you can choose to use the graphical user interface that you might recognize from other programs such as Paint:
+
+![Colordialog](https://www.gsfparser.tk/wp-content/uploads/2017/03/colordialog.png)
+
+You can use the _Export_ button in the color scheme window to export your custom profile to a text file so you can share it with your friends or take it with you to another device. You can import your settings with the _Import_ button.
+
+### Date format
+You can choose the format the dates are displayed in to fit your locale. You can choose either YYYY-MM-DD (e.g. 2016-02-24) or YYYY-DD-MM (e.g. 2016-24-02).
+
+## Parsing settings
+
+
+## Share settings
+
+
+## Real-time parsing settings
