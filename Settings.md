@@ -32,6 +32,10 @@ You can use the _Export_ button in the color scheme window to export your custom
 ### Date format
 You can choose the format the dates are displayed in to fit your locale. You can choose either YYYY-MM-DD (e.g. 2016-02-24) or YYYY-DD-MM (e.g. 2016-24-02).
 
+### Faction setting
+You have the option to choose the images and names of the ships of the Republic Faction instead of just the Imperial Faction.
+![Flashfire](https://github.com/RedFantom/GSF-Parser/blob/master/assets/img/Flashfire.png)
+
 ## Parsing settings
 
 
