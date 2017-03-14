@@ -38,6 +38,11 @@ You have the option to choose the images and names of the ships of the Republic 
 
 ## Parsing settings
 
+### CombatLogs folder
+This is the folder where the GSF Parser goes to look for your CombatLogs. The files found here are used for both realtime parsing and file parsing. This folder is automatically generated at the first run of the GSF Parser, and you will receive an error message if the folder cannot be found. You can change the folder by either entering the folder manually or by clicking the _Choose_ button and selecting a folder in a nice interface.
+
+### Player identification
+This is a feature that is planned with the GSF Server. Using the GSF Server, the GSF Parser would be able to determine the names of the enemies that attacked you, with what weapons they did this and by whom you were killed. However, as the GSF Server is not ready yet, this feature is not yet available.
 
 ## Share settings
 
