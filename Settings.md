@@ -46,5 +46,10 @@ This is a feature that is planned with the GSF Server. Using the GSF Server, the
 
 ## Share settings
 
+### Server for sharing
+Here you can enter the domain name of the server you would like to use for name sharing and other GSF Server features. The GSF Server will initially be available on `parser.thrantasquadron.tk` if it is ready, but you can of course choose to run your own server. All servers based on GSF Server code will be able to handle characters on different servers and factions.
+
+### Sharing CombatLogs
+This is a feature that is planned with the GSF Server. You will be able to choose whether all your CombatLogs will be automatically uploaded for both statistical analysis and providing a Leaderboard to the GSF Server. However, as the GSF Server is not ready yet, this feature is not yet available.
 
 ## Real-time parsing settings
