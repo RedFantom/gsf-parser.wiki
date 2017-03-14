@@ -53,3 +53,18 @@ Here you can enter the domain name of the server you would like to use for name 
 This is a feature that is planned with the GSF Server. You will be able to choose whether all your CombatLogs will be automatically uploaded for both statistical analysis and providing a Leaderboard to the GSF Server. However, as the GSF Server is not ready yet, this feature is not yet available.
 
 ## Real-time parsing settings
+
+### Overlay settings
+Some settings in this section speak for itself, but the more complicated ones are highlighted below.
+
+#### Opacity
+This is an index number that sets the opacity (transparency) of the overlay window as a whole. At 1.0, all contents are solid. At 0.0, all contents are invisible.
+
+#### Size
+If you choose a small size for the overlay, the statistics shown are limited to four (damage dealt, damage taken, selfdamage and healing received) and the overlay is about half as large as in the big variant.
+
+#### Only in GSF match
+When this setting is enabled, the overlay is only shown if the player is detected to be in a GSF match. This will happen as soon as the user executes a GSF ability. This means there might be a short delay in the appearance of the overlay. The overlay will hide itself as soon as the match ends.
+
+### Parsing timeout
+This is the amount of time in seconds that the GSF Parser sleeps after a check cycle on the most recent CombatLog. If you increase this, changes are detected more quickly, but the performance penalty (IO usage) increases. It is not recommended to change this unless you are experiencing performance issues.
