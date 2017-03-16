@@ -3,4 +3,7 @@ We do our best to make the GSF Parser as simple and straightforward to use as po
 ## Features
 The GSF Parser currently supports file parsing, real-time parsing and generating graphs of your CombatLogs. To use all features, make sure your CombatLogs folder is correctly set in the settings. If you see less CombatLogs than you think you should, check the folder and how much you have played since the [`Combat logging to file`](https://www.github.com/RedFantom/GSF-Parser/wiki/Installation) was enabled. If you want to take a look at the features currently in development, you can check the [issues](https://www.github.com/RedFantom/GSF-Parser/issues)-tracker of the repository.
 
+## Performance impact
+When looking at this program, you may be wondering: "My laptop is so crappy, wouldn't it make the whole thing crash?" Or maybe you're just worried about the health of your computer. Currently, the GSF Parser hardly uses any memory or CPU time, which means that the performance impact while file parsing will be negligible. However, while realtime parsing the IO usage will be about equal to that of a light browser, which means that you might experience slightly longer loading times than when not using the feature. SSD-owners among you: the GSF Parser currently only writes to a settings file, it does not write CombatLogs. Therefore the impact on SSD-lifespan is not even close to that of your average browser.
+
 You can find out more about each feature by clicking the sub-item in the list on the right.
