@@ -1,1 +1,1 @@
-The GSF Parser contains a list that contains some of the most useful resources for Galactic StarFighter.
+The GSF Parser contains a list that contains some of the most useful resources for Galactic StarFighter. You can find them here in a list. The header for each resource in dark blue is also a link, you can click it to immediately open the resource in your favourite browser. If you own a resource or you found one that is particularly helpful, feel free to send suggestions to [redfantom@outlook.com](mailto:redfantom@outlook.com) or fork the repository and propose changes.
