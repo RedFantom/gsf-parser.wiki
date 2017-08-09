@@ -9,6 +9,7 @@ We want to give special thanks to:
 - Nightmaregale, for bèta testing the GSF Parser
 - Pyril, for help with both abstract and concrete brainstorming
 - Close-shave, for help with the mathemetics and physics of Galactic StarFighter
+- Jedipedia, for providing the clean map textures of the TDM maps
 
 ## Modules and code snippets
 The GSF Parser wouldn't have been possible without the following developers who shared their creations with the world:
