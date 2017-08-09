@@ -10,14 +10,9 @@ There are various settings available for the overlay, about which you can find o
 ![overlay](https://www.gsfparser.tk/wp-content/uploads/2017/03/overlay.png)
 
 ## Screen Parsing
-The parsing of automatically taken screenshots is a feature that is currently in development, but it will provide a lot of new features for realtime parsing, including:
-- Map recognition
-- Match type recognition
-- Score recognition
-- Target name recognition
-- Buffs and debuffs recognition for the enemy
-- Weapons and components recognition at the start of the match
-- Shield and hull health recognition
-- Tracking penalty calculation
-- Hit chance calculation
-- Possibly time to kill calculation
+Screen parsing currently provides the following features:
+- Tracking penalty (also available in overlay)
+- Ship health
+- Power management state
+The information is gathered while real-time parsing and in a match, and can be viewed afterwards by using file parsing.
+
