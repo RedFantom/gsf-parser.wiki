@@ -7,6 +7,6 @@
   * *[Graphs](https://github.com/RedFantom/GSF-Parser/wiki/Graphs)*
   * *[Characters](https://github.com/RedFantom/GSF-Parser/wiki/Characters)*
   * *[Builds](https://github.com/RedFantom/GSF-Parser/wiki/Builds)*
-  * *[Strategies](https://github.com/RedFantom/GSF-Parser/wiki/Graphs)*
+  * *[Strategies](https://github.com/RedFantom/GSF-Parser/wiki/Strategies)*
   * *[Settings](https://github.com/RedFantom/GSF-Parser/wiki/Settings)*
 - [Credits](https://github.com/RedFantom/GSF-Parser/wiki/Credits)
