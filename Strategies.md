@@ -18,8 +18,9 @@ If you do not want to build the same elements over and over again for a single S
 
 # Collaboration
 ![Sharing](https://www.gsfparser.tk/wp-content/uploads/2018/05/strategies_settings.png)
+
 You can collaborate on Strategies with up to eight people at a time by making use of the Settings panel. One person should run the Strategy Server, having setup a port-forward to his or her PC on the selected port. This will allow the other users to connect to that computer and share their strategies, elements, and edit strategies they all have in real-time with each other.
 The master of the server will see an additional settings panel to control user permissions and what strategies are shared among all users. Give it a go, it has been tested!
 
-# Exporting
+## Exporting
 From the settings window as mentioned above, you can also export specific strategies to normal files you can share with your friends. You can import the files from the same menu.
